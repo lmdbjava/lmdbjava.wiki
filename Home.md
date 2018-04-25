@@ -1,1 +1,3 @@
-Welcome to the lmdbjava wiki!
+Welcome to the LmdbJava wiki!
+
+Please see the [[Change Log]].
