@@ -1,3 +1,8 @@
+### 0.6.2 (Currently Unreleased)
+* Fixed `KeyRange` `IndexOutOfBoundsException` bug ([#101](https://github.com/lmdbjava/lmdbjava/issues/101))
+* Modifications to build and execute on Java 11 (Java 8 remains the minimum version)
+* Updated dependencies: JNR-FFF, Agrona, Guava and Netty
+
 ### 0.6.1 (25 Apr 2018)
 * Fixed `KeyRange` reverse iteration bugs ([#72](https://github.com/lmdbjava/lmdbjava/issues/72), [#86](https://github.com/lmdbjava/lmdbjava/issues/86), [#89](https://github.com/lmdbjava/lmdbjava/issues/89))
 * Fixed `ByteBuffer.order()` determinism from reused buffers ([#76](https://github.com/lmdbjava/lmdbjava/issues/76))
