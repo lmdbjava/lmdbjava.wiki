@@ -1,5 +1,9 @@
 ### 0.6.2 (Currently Unreleased)
 * Fixed `KeyRange` `IndexOutOfBoundsException` bug ([#101](https://github.com/lmdbjava/lmdbjava/issues/101))
+* Fixed Netty `IndexOutOfBoundsException` due to writer index exceeding buffer capacity ([#113](https://github.com/lmdbjava/lmdbjava/issues/113))
+* `Env` `maxReader` now defaults to 126 as per LMDB C library ([#114](https://github.com/lmdbjava/lmdbjava/issues/114))
+* `Env` now offers `setMaxReader(long)` to change map size while in use ([#112](https://github.com/lmdbjava/lmdbjava/issues/112))
+* Documentation improvements ([#105](https://github.com/lmdbjava/lmdbjava/issues/105), [#99](https://github.com/lmdbjava/lmdbjava/issues/99))
 * Modifications to build and execute on Java 11 (Java 8 remains the minimum version)
 * Updated dependencies: JNR-FFF, Agrona, Guava and Netty
 
