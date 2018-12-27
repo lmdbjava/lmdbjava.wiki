@@ -1,4 +1,7 @@
-### 0.6.2 (Currently Unreleased)
+### 0.6.3 (Currently Unreleased)
+
+
+### 0.6.2 (27 Dec 2018)
 * Fixed `KeyRange` `IndexOutOfBoundsException` bug ([#101](https://github.com/lmdbjava/lmdbjava/issues/101))
 * Fixed Netty `IndexOutOfBoundsException` due to writer index exceeding buffer capacity ([#113](https://github.com/lmdbjava/lmdbjava/issues/113))
 * `Env` `maxReader` now defaults to 126 as per LMDB C library ([#114](https://github.com/lmdbjava/lmdbjava/issues/114))
