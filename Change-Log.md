@@ -1,4 +1,6 @@
-### 0.6.3 (Currently Unreleased)
+### 0.6.4 (Currently Unreleased)
+
+### 0.6.3 (08 Feb 2019)
 * Fixed Windows 10 segmentation faults on Java 9 or above ([#97](https://github.com/lmdbjava/lmdbjava/issues/97))
 * Fixed Java 8 compiler use ([#116](https://github.com/lmdbjava/lmdbjava/issues/116))
 * Updated bundled LMDB library to version 0.9.23 ([#115](https://github.com/lmdbjava/lmdbjava/issues/115))
