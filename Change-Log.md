@@ -1,4 +1,7 @@
 ### 0.6.4 (Currently Unreleased)
+* Added `Verifier` class to assist with support ([#124](https://github.com/lmdbjava/lmdbjava/issues/124))
+* Fixed bug where custom comparator in use across GC ([#125](https://github.com/lmdbjava/lmdbjava/issues/125))
+* Updated dependencies: Agrona and Netty
 
 ### 0.6.3 (08 Feb 2019)
 * Fixed Windows 10 segmentation faults on Java 9 or above ([#97](https://github.com/lmdbjava/lmdbjava/issues/97))
