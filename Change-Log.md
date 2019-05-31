@@ -1,5 +1,6 @@
 ### 0.6.4 (Currently Unreleased)
 * Added `Verifier` class to assist with support ([#124](https://github.com/lmdbjava/lmdbjava/issues/124))
+* Fixed bug where custom comparator used across threads ([#127](https://github.com/lmdbjava/lmdbjava/issues/127))
 * Fixed bug where custom comparator in use across GC ([#125](https://github.com/lmdbjava/lmdbjava/issues/125))
 * Updated dependencies: Agrona and Netty
 
