@@ -2,6 +2,8 @@
 * Added `Verifier` class to assist with support ([#124](https://github.com/lmdbjava/lmdbjava/issues/124))
 * Fixed bug where custom comparator used across threads ([#127](https://github.com/lmdbjava/lmdbjava/issues/127))
 * Fixed bug where custom comparator in use across GC ([#125](https://github.com/lmdbjava/lmdbjava/issues/125))
+* Fixed Netty `IndexOutOfBoundsException` due to unexpected buffer class ([#133](https://github.com/lmdbjava/lmdbjava/issues/133))
+* Improved `TutorialTest` so it doesn't unnecessarily use readers ([#129](https://github.com/lmdbjava/lmdbjava/issues/129))
 * Updated dependencies: Agrona and Netty
 
 ### 0.6.3 (08 Feb 2019)
