@@ -1,4 +1,6 @@
-### 0.6.4 (Currently Unreleased)
+### 0.7.1 (Currently Unreleased)
+
+### 0.7.0 (04 Jun 2019)
 * Added `Verifier` class to assist with support ([#124](https://github.com/lmdbjava/lmdbjava/issues/124))
 * Fixed bug where custom comparator used across threads ([#127](https://github.com/lmdbjava/lmdbjava/issues/127))
 * Fixed bug where custom comparator in use across GC ([#125](https://github.com/lmdbjava/lmdbjava/issues/125))
