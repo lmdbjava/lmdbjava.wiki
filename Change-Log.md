@@ -1,4 +1,5 @@
-### 0.7.1 (Currently Unreleased)
+### 0.8.0 (Currently Unreleased)
+* Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
 
 ### 0.7.0 (04 Jun 2019)
 * Added `Verifier` class to assist with support ([#124](https://github.com/lmdbjava/lmdbjava/issues/124))
