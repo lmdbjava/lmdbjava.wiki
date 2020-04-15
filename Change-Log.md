@@ -1,6 +1,7 @@
 ### 0.8.0 (Currently Unreleased)
 * Update to LMDB native library 0.9.24 ([#148](https://github.com/lmdbjava/lmdbjava/issues/148))
 * Added support for `mdb_dbi_flags` ([#146](https://github.com/lmdbjava/lmdbjava/pull/146))
+* Added `Cursor.get(BufferProxy, BufferProxy, SeekOp)` method ([#100](https://github.com/lmdbjava/lmdbjava/pull/100))
 * JavaDoc improvements ([#141](https://github.com/lmdbjava/lmdbjava/pull/141))
 * Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
 * Updated dependencies: JNR, Agrona and Netty
