@@ -1,6 +1,7 @@
 ### 0.8.0 (Currently Unreleased)
 * Update to LMDB native library 0.9.24 ([#148](https://github.com/lmdbjava/lmdbjava/issues/148))
 * Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
+* Updated dependencies: JNR, Agrona and Netty
 
 ### 0.7.0 (04 Jun 2019)
 * Added `Verifier` class to assist with support ([#124](https://github.com/lmdbjava/lmdbjava/issues/124))
