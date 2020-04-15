@@ -1,4 +1,5 @@
 ### 0.8.0 (Currently Unreleased)
+* Update to LMDB native library 0.9.24 ([#148](https://github.com/lmdbjava/lmdbjava/issues/148))
 * Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
 
 ### 0.7.0 (04 Jun 2019)
