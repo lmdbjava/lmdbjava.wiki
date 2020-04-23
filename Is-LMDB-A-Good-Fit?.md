@@ -1,6 +1,6 @@
 # Introduction 
 
-There are numerous persistence options available to applications, ranging from simply writing out a serialising data structure right through to using globally distributed cloud databases. With so many alternatives, it can be challenging to narrow them down into a reasonable subset for hands-on evaluation.
+There are numerous persistence options available to applications, ranging from simply writing out a serialised data structure right through to using globally distributed cloud databases. With so many alternatives, it can be challenging to narrow them down into a reasonable subset for hands-on evaluation.
 
 This wiki page seeks to assist you understand what LMDB is, situations where it's a good fit, and situations where it's not such a good fit. It also suggests some other persistence options you might wish to consider.
 
