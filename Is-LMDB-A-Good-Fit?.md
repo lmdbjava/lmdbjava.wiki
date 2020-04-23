@@ -52,7 +52,7 @@ There are also some specific technical situations where LMDB is not an ideal fit
 * Minimal write latency (as LMDB maintains its B+ Tree during writes)
 * Inbuilt compression required (you can compress values yourself though)
 
-# What other data stores might I consider?
+# Which other data stores might I consider?
 
 Beyond the widely-known (eg SQL servers) or heavily-marketed (eg distributed cloud) database candidates, there are other persistence technologies which may be worth considering.
 
