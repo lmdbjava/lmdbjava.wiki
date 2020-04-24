@@ -52,13 +52,15 @@ There are also some specific technical situations where LMDB is not an ideal fit
 * Minimal write latency (as LMDB maintains its B+ Tree during writes)
 * Inbuilt compression required (you can compress values yourself though)
 
-# Which other data stores might I consider?
+# Other embeddable databases?
 
-Beyond the widely-known (eg SQL servers) or heavily-marketed (eg distributed cloud) database candidates, there are other persistence technologies which may be worth considering.
+There are many open source databases which can be embedded in Java applications. Below we've listed some of the more mature, maintained, widely-used options and placed them into categories to assist with comparison.
 
-If you need a pure Java embedded key-value store (ie you cannot call a native library, even if it's transparently bundled within the JAR), [MapDB](http://www.mapdb.org/), [Xodus](https://github.com/JetBrains/xodus), and [Chronicle Map](https://github.com/OpenHFT/Chronicle-Map) are several options. They offer different feature sets and trade-offs (eg replication support, indexes, support or otherwise for ordered key iteration etc).
+If you need a feature-rich SQL server but prefer the simplifications of an embedded store, [H2 Database](https://h2database.com), [HSQLDB](http://hsqldb.org/) and [Apache Derby](https://db.apache.org/derby/) are good options. They don't offer the high performance or effort-free operational characteristics of LMDB (especially if you're storing large quantities of data), but they will allow you to use familiar SQL and easily migrate to a network-accessible deployment or other SQL database if required.
 
-For an embedded key-value database that generally completes writes more quickly than LMDB, the [LSM](https://en.wikipedia.org/wiki/Log-structured_merge-tree) family of stores are an option. These include projects like [LevelDB](https://github.com/google/leveldb) and [RocksDB](https://rocksdb.org/), both of which offer inbuilt compression. The downside of the LSM pattern is that it requires many files to store the data and in turn more operational complexity, tuning, file handles and compaction threads at runtime. They're also slower for most read and cursor iteration use cases, plus result in more disk I/O due to log compaction.
+For a pure Java embedded key-value store (ie you cannot call a native library, even if it's transparently bundled within the JAR like we provide with LmdbJava), [MapDB](http://www.mapdb.org/), [Xodus](https://github.com/JetBrains/xodus), and [Chronicle Map](https://github.com/OpenHFT/Chronicle-Map) are several options. They offer different feature sets and trade-offs (eg replication support, indexes, support or otherwise for ordered key iteration etc).
+
+Should you need an embedded key-value database that generally completes writes more quickly than LMDB, the [LSM](https://en.wikipedia.org/wiki/Log-structured_merge-tree) family of stores are an option. These include projects like [LevelDB](https://github.com/google/leveldb) and [RocksDB](https://rocksdb.org/), both of which offer inbuilt compression. The downside of the LSM pattern is that it requires many files to store the data and in turn more operational complexity, tuning, file handles and compaction threads at runtime. They're also slower for most read and cursor iteration use cases, plus result in more disk I/O due to log compaction.
 
 To store large quantities of columnar data while remaining operationally simple (eg a single data file), projects such as [Apache ORC](https://orc.apache.org/), [Apache Parquet](https://parquet.apache.org/) and [HDF](https://www.hdfgroup.org/) are worth considering. These formats are widely supported across different programming environments, are mostly self-describing and usually offer inbuilt compression. They lack features like transactions, multi-process concurrency and low cost writes.
 
