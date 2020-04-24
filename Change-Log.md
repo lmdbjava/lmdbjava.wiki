@@ -5,6 +5,7 @@
 * Added `Cursor.get(BufferProxy, BufferProxy, SeekOp)` method ([#100](https://github.com/lmdbjava/lmdbjava/pull/100))
 * JavaDoc improvements ([#141](https://github.com/lmdbjava/lmdbjava/pull/141))
 * Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
+* `CursorIterator.iterable()` should only return once ([#153](https://github.com/lmdbjava/lmdbjava/issues/153))
 * Updated dependencies: JNR-FFI, Agrona and Netty
 
 ### 0.7.0 (04 Jun 2019)
