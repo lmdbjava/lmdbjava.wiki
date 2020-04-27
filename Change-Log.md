@@ -6,6 +6,7 @@
 * JavaDoc improvements ([#141](https://github.com/lmdbjava/lmdbjava/pull/141))
 * Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
 * `CursorIterator.iterable()` should only return once ([#153](https://github.com/lmdbjava/lmdbjava/issues/153))
+* `CursorIterator` design changes ([#154](https://github.com/lmdbjava/lmdbjava/issues/154))
 * Updated dependencies: JNR-FFI, Agrona and Netty
 
 ### 0.7.0 (04 Jun 2019)
