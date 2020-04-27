@@ -7,6 +7,7 @@
 * Fixed typo in `ConstantDerivedException` class name ([#137](https://github.com/lmdbjava/lmdbjava/issues/137))
 * `CursorIterator.iterable()` should only return once ([#153](https://github.com/lmdbjava/lmdbjava/issues/153))
 * `CursorIterator` design changes ([#154](https://github.com/lmdbjava/lmdbjava/issues/154))
+* Allow configuration of target directory for extracted library ([#155](https://github.com/lmdbjava/lmdbjava/issues/155))
 * Updated dependencies: JNR-FFI, Agrona and Netty
 
 ### 0.7.0 (04 Jun 2019)
