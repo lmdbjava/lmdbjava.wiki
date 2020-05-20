@@ -4,4 +4,5 @@ The purpose of this wiki is to assist the community - and in particular new user
 
 * [[Is LMDB A Good Fit?]]
 * [[Buffers]]
+* [[Keys]]
 * [[Change Log]]
