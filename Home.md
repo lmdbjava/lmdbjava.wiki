@@ -7,4 +7,5 @@ The purpose of this wiki is to assist the community - and in particular new user
 * [[Keys]]
 * [[Value Serialisation and Compression]]
 * [[Concurrency]]
+* [[Storage Efficiency]]
 * [[Change Log]]
