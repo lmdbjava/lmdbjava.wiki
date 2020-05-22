@@ -8,6 +8,7 @@
 * `CursorIterator.iterable()` should only return once ([#153](https://github.com/lmdbjava/lmdbjava/issues/153))
 * `CursorIterator` design changes ([#154](https://github.com/lmdbjava/lmdbjava/issues/154))
 * Allow configuration of target directory for extracted library ([#155](https://github.com/lmdbjava/lmdbjava/issues/155))
+* Fix bug where `Env.copy(File, CopyFlags)` should permit destination to be a file ([#157](https://github.com/lmdbjava/lmdbjava/issues/157))
 * `ByteArrayProxy` should be accessed using `PROXY_BA` (commit [57b1b5](https://github.com/lmdbjava/lmdbjava/commit/57b1b5b48e150d47d3184c6681e3a0e98a0e1591))
 * `DirectBufferProxy` should be accessed using `PROXY_DB` (commit [b60e7d](https://github.com/lmdbjava/lmdbjava/commit/b60e7d009da57bc3d311e65f0f8c01769b2cf88c))
 * Created [wiki pages](https://github.com/lmdbjava/lmdbjava/wiki) to assist new users ([#151](https://github.com/lmdbjava/lmdbjava/issues/151))
