@@ -10,6 +10,7 @@
 * Allow configuration of target directory for extracted library ([#155](https://github.com/lmdbjava/lmdbjava/issues/155))
 * `ByteArrayProxy` should be accessed using `PROXY_BA` (commit [57b1b5](https://github.com/lmdbjava/lmdbjava/commit/57b1b5b48e150d47d3184c6681e3a0e98a0e1591))
 * `DirectBufferProxy` should be accessed using `PROXY_DB` (commit [b60e7d](https://github.com/lmdbjava/lmdbjava/commit/b60e7d009da57bc3d311e65f0f8c01769b2cf88c))
+* Created [wiki pages](https://github.com/lmdbjava/lmdbjava/wiki) to assist new users ([#151](https://github.com/lmdbjava/lmdbjava/issues/151))
 * Updated dependencies: JNR-FFI, Agrona and Netty
 
 ### 0.7.0 (04 Jun 2019)
