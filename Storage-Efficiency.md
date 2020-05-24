@@ -118,6 +118,6 @@ If you need to store larger values, it’s worth considering LMDB’s page alloc
 
 # Conclusion
 
-We have seen that LMDB storage consumption can be examined using several approaches, including `Env.info()`, `Env.stat()`, `ls`, `du` and `stat`. Each tool offers a different insight into the space being consumed and why. If asking for consumption-related advice on the issue tracker, please include the the output of these tools.
+We have seen that LMDB storage consumption can be examined using several approaches, including `Env.info()`, `Env.stat()`, `ls`, `du` and `stat`. Each tool offers a different insight into the space being consumed and why. If asking for consumption-related advice on the issue tracker, please include the output of these tools.
 
 There are always storage consumption benefits by reducing concurrent `Txn`s, reducing the size of the records you’re asking LMDB to store, and inserting data in order of key. We’ve also touched on some of the page sizing internals if you are storing larger values.
