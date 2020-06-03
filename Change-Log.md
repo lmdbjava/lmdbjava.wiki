@@ -1,4 +1,11 @@
-### 0.8.0 (Currently Unreleased)
+### 0.8.2 (Currently unreleased)
+
+* No changes so far
+
+### 0.8.1 (04 Jun 2020)
+* Recompiled with Java 8 to fix JDK 9+ regression with `NoSuchMethodError` in `ByteBuffer` ([#158](https://github.com/lmdbjava/lmdbjava/issues/158))
+
+### 0.8.0 (02 Jun 2020)
 * Update to LMDB native library 0.9.24 ([#148](https://github.com/lmdbjava/lmdbjava/issues/148))
 * Promote Netty support from test to main source code ([#152](https://github.com/lmdbjava/lmdbjava/issues/152))
 * Added support for `mdb_dbi_flags` ([#146](https://github.com/lmdbjava/lmdbjava/pull/146))
