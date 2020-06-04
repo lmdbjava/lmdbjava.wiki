@@ -52,6 +52,8 @@ There are also some specific technical situations where LMDB is not an ideal fit
 * Minimal write latency (as LMDB maintains its B+ Tree during writes)
 * Inbuilt compression required (you can compress values yourself though)
 
+Our [other wiki pages](https://github.com/lmdbjava/lmdbjava/wiki) offer detailed advice on how to use LMDB in a manner that addresses most of these areas (eg serialisation models, concurrency strategies, value compression, storage space optimisation more generally etc).
+
 # Other embeddable databases?
 
 There are many open source databases which can be embedded in Java applications. Below we've listed some of the more mature, maintained, widely-used options and placed them into categories to assist with comparison.
@@ -68,4 +70,6 @@ Data that adheres to a triple format (subject - predicate - object) is often bet
 
 # Conclusion
 
-We hope you have a better sense of where LMDB fits into the persistence landscape. It is extremely well suited to situations which require a highly efficient and operationally simple key-value store. Nevertheless, LMDB is a key-value store - not a high level database - and as such we've tried to objectively highlight specific situations where you might be better served by other approaches. Please feel free to ask a question on the [LmdbJava issue tracker](https://github.com/lmdbjava/lmdbjava/issues) if you have any queries.
+We hope you have a better sense of where LMDB fits into the persistence landscape. It is extremely well suited to situations which require a highly efficient and operationally simple key-value store. Nevertheless, LMDB is a key-value store - not a high level database - and as such we've tried to objectively highlight specific situations where you might be better served by other approaches. 
+
+Please see our [other wiki pages](https://github.com/lmdbjava/lmdbjava/wiki) for more more high-level information about how to use LmdbJava. You're also welcome to ask a question on the [issue tracker](https://github.com/lmdbjava/lmdbjava/issues) if you have any queries.
