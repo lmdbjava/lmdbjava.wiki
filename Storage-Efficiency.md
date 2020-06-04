@@ -85,14 +85,14 @@ $ ls -lh lmdb lmdb-copy
 
 The `lmdb-copy` is the same size as our earlier (non-memory-mapped) copy. This is exactly what you’d expect given the database should end up with only a single 64 KiB record at the end. But what is going on with the `lmdb` database? It’s gone from 1.1 MiB to 50 MiB. This is because it’s a sparse file and `ls` reports the allocated size (not the consumed size).
 
-If we use `du`, we discover the actual space consumed by the sparse file is 1.1 MiB:
+If we use `du`, we discover the actual space consumed by the sparse file is 1.1 MiB. This is the same size as our earlier run without a sparse file:
 
 ```
 $ du -h lmdb
 1.1M	lmdb
 ```
 
-We can verify this further using `stat`. While it reports the 50 GiB file, it only uses 2216 blocks:
+We can verify this further using `stat`. While it reports the 50 GiB file, it only uses 2216 blocks (very close to the 2168 blocks reported on our earlier run):
 
 ```
 $ stat lmdb | head -n 2
