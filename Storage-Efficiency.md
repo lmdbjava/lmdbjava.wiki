@@ -4,7 +4,7 @@ We often receive questions about how LMDB stores data, especially when disk spac
 
 # Default Environments
 
-To help make this wiki page more informative, let’s use the `Verifier` that ships with LMDB so we have a database to look at. The `Verifier` is useful for proving that LMDB is operating properly on a given system, and for our purposes provides a convenient way to create a database containing several `Dbi`s with lots of `Txn`s and a variety of insert, delete and read use cases.
+To help make this wiki page more informative, let’s use the `Verifier` that ships with LmdbJava so we have a database to look at. The `Verifier` is useful for proving that LMDB is operating properly on a given system, and for our purposes provides a convenient way to create a database containing several `Dbi`s with lots of `Txn`s and a variety of insert, delete and read use cases.
 
 To run the `Verifier` we’ll use the following code:
 
