@@ -33,7 +33,7 @@ EnvInfo{lastPageNumber=276, lastTransactionId=60, mapAddress=0, mapSize=52428800
 Stat{branchPages=0, depth=1, entries=5, leafPages=1, overflowPages=0, pageSize=4096}
 ```
 
-`Verifier` currently works by writing out an entry that comprises of an incrementing `long` key and a 64 KiB random value, then deleting the prior record. In this run we created 3521 records, of which 3520 would have been deleted. Note that `entries=5` indicates there are 5 `Dbi`s in the environment (not 5 records). Because `Verifier` cycles through a new `Txn` every 64 records, so we should see around 55 transactions (3521 / 64). Indeed we see a slightly-higher value of `lastTransactionId=60` because there were also 5 transactions to create the `Dbi`s. When our database is closed, it should contain only one record, and that one record should be around 64 KiB .
+`Verifier` currently works by writing out a record that comprises of an incrementing `long` key and a 64 KiB random value, then deleting the prior record. In this run we created 3521 records, of which 3520 would have been deleted. Note that `entries=5` indicates there are 5 `Dbi`s in the environment (not 5 records). Because `Verifier` cycles through a new `Txn` every 64 records, so we should see around 55 transactions (3521 / 64). Indeed we see a slightly-higher value of `lastTransactionId=60` because there were also 5 transactions to create the `Dbi`s. When our database is closed, it should contain only one record, and that one record should be around 64 KiB .
 
 Let’s have a look at the size of the resulting database files, starting with `ls`:
 
@@ -114,7 +114,7 @@ If you are inserting data in sequential order and will not be adding random data
 
 To recover space you can perform a copy with ` MDB_CP_COMPACT` like we saw earlier. If a database requires no further modifications (as is often the case with time series or archival data) you can save space by generating a new database in key order.
 
-If you need to store larger values, it’s worth considering LMDB’s page allocation approach. A page is usually 4096 bytes and requires a 16 byte header. This leaves 4080 bytes for entries. Each entry consists of an 8 byte overhead plus the user data (ie length of the user-provided key and value). With a minimum of 2 records per page, the optimal value for the user-provided key and value is 2032 bytes (ie (4080 / 2) – 8). If entries are larger than this, they spill to overflow pages. Larger entries should provide user data in 4096 byte increments, less 16 bytes for the initial header.
+If you need to store larger values, it’s worth considering LMDB’s page allocation approach. A page is usually 4096 bytes and requires a 16 byte header. This leaves 4080 bytes for records. Each record consists of an 8 byte overhead plus the user data (ie length of the user-provided key and value). With a minimum of 2 records per page, the optimal value for the user-provided key and value is 2032 bytes (ie (4080 / 2) – 8). If records are larger than this, they spill to overflow pages. Larger records should provide user data in 4096 byte increments, less 16 bytes for the initial header.
 
 # Conclusion
 
