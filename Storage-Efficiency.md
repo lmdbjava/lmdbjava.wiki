@@ -73,7 +73,7 @@ EnvInfo{lastPageNumber=276, lastTransactionId=37, mapAddress=0, mapSize=52428800
 Stat{branchPages=0, depth=1, entries=5, leafPages=1, overflowPages=0, pageSize=4096}
 ```
 
-Here we see we only processed 2049 records, which was materially fewer than the earlier (non-memory-mapped) approach. But our goal here is to look at disk space - not benchmark the various `Env` flags – so we’ll just look at the broader report.
+Here we see we only processed 2049 records, which was materially fewer than the earlier (non-memory-mapped) approach. But our goal here is to look at disk space – not benchmark the various `Env` flags – so we’ll just look at the broader report.
 
 It’s interesting to note that despite far few records being processed and correspondingly fewer transactions (37), the last page number is once again 276. Let’s take a look at `ls` again:
 
@@ -83,7 +83,7 @@ $ ls -lh lmdb lmdb-copy
 -rw-r----- 1 bpa bpa 80K May 22 13:14 lmdb-copy
 ```
 
-The `lmdb-copy` is the same size as our earlier (non-memory-mapped) copy. This is exactly what you’d expect given the database should end up with only a single 64 KiB record at the end. But is going on with the `lmdb` database? It’s gone from 1.1 MiB to 50 MiB. This is because it’s a sparse file and `ls` reports the allocated size (not the consumed size).
+The `lmdb-copy` is the same size as our earlier (non-memory-mapped) copy. This is exactly what you’d expect given the database should end up with only a single 64 KiB record at the end. But what is going on with the `lmdb` database? It’s gone from 1.1 MiB to 50 MiB. This is because it’s a sparse file and `ls` reports the allocated size (not the consumed size).
 
 If we use `du`, we discover the actual space consumed by the sparse file is 1.1 MiB:
 
