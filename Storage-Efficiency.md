@@ -63,7 +63,7 @@ $ stat lmdb | head -n 2
 
 # Memory-Mapped Environments
 
-Let’s change the way we create the database to use a memory-mapped file. In doing LMDB allocates a [sparse file](https://en.wikipedia.org/wiki/Sparse_file) to hold the data. This usually provides performance gains by reducing allocations (at the expense of some safety). To use a memory-mapped file we open the `Env` with an additional flag: `EnvFlags.MDB_WRITEMAP`.
+Let’s change the way we create the database to use a memory-mapped file. This will result in LMDB allocating a [sparse file](https://en.wikipedia.org/wiki/Sparse_file) to hold the data. This usually provides performance gains by reducing allocations (at the expense of some safety). To use a memory-mapped file we open the `Env` with an additional flag: `EnvFlags.MDB_WRITEMAP`.
 
 After deleting the old databases and running again with `MDB_WRITEMAP` we receive:
 
