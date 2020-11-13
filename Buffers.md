@@ -31,7 +31,7 @@ Because the Java programming language has always maintained such a strong emphas
 
 Given that minimising latency is one of the key goals of LmdbJava, we resolve the above issues by using "illegal" Java APIs to get or set a `ByteBuffer`’s underlying memory address and size. We implement this through private field reflection or using the `Unsafe` class. Such techniques are widely used in low latency Java programming and as such are unlikely to be abruptly removed in the future. In the worst case scenario of their complete removal, we can always fall back to instantiating `ByteBuffer`s on each operation and copying memory.
 
-The use `ByteBuffer` with LmdbJava, there are two buffer proxies available. The safer, reflection-based option is obtained by instantiating `Env` with `ByteBufferProxy.PROXY_SAFE`. To use the faster option that relies on the `Unsafe` class, use `ByteBufferProxy.PROXY_OPTIMAL`.
+To use `ByteBuffer` with LmdbJava, there are two buffer proxies available. The safer, reflection-based option is obtained by instantiating `Env` with `ByteBufferProxy.PROXY_SAFE`. To use the faster option that relies on the `Unsafe` class, use `ByteBufferProxy.PROXY_OPTIMAL`.
 
 # byte[]
 
