@@ -1,6 +1,7 @@
 ### 0.8.2 (Currently unreleased)
 
 * Support user-defined Netty `PooledByteBufAllocator` ([#162](https://github.com/lmdbjava/lmdbjava/pull/162))
+* Fix bug when comparing `ByteBuffer`s with differing lengths ([#170](https://github.com/lmdbjava/lmdbjava/pull/170))
 
 ### 0.8.1 (04 Jun 2020)
 * Recompiled with Java 8 to fix JDK 9+ regression with `NoSuchMethodError` in `ByteBuffer` ([#158](https://github.com/lmdbjava/lmdbjava/issues/158))
