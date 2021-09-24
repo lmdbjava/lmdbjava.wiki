@@ -1,4 +1,6 @@
-### 0.8.2 (Currently unreleased)
+### 0.8.3 (Currently unreleased)
+
+### 0.8.2 (24 Sep 2021)
 
 * Support user-defined Netty `PooledByteBufAllocator` ([#162](https://github.com/lmdbjava/lmdbjava/pull/162))
 * Fix bug when comparing `ByteBuffer`s with differing lengths ([#170](https://github.com/lmdbjava/lmdbjava/pull/170))
