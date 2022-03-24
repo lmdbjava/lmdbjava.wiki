@@ -1,4 +1,5 @@
 ### 0.8.3 (Currently unreleased)
+* Update to LMDB native library 0.9.29 ([#194](https://github.com/lmdbjava/lmdbjava/issues/194))
 
 ### 0.8.2 (24 Sep 2021)
 
