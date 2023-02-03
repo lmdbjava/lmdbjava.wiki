@@ -2,6 +2,7 @@
 * Update to LMDB native library 0.9.29 ([#194](https://github.com/lmdbjava/lmdbjava/issues/194))
 * Fix bug where `Cursor` won't release `KeyVal` if write `Txn` already closed ([#197](https://github.com/lmdbjava/lmdbjava/issues/197))
 * Support Netty `ByteBuf` variable sized data ([#183](https://github.com/lmdbjava/lmdbjava/issues/183))
+* `Env` concurrency documentation clarifications ([#195](https://github.com/lmdbjava/lmdbjava/issues/195))
 * Updated dependencies: JNR-FFI, Agrona and Netty
 
 ### 0.8.2 (24 Sep 2021)
