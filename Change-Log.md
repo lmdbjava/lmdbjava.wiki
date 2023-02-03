@@ -5,6 +5,7 @@
 * `Env` concurrency documentation clarifications ([#195](https://github.com/lmdbjava/lmdbjava/issues/195))
 * `Env.openDbi(..)` now supports user-defined `Txn` ([#192](https://github.com/lmdbjava/lmdbjava/issues/192))
 * `DirectBufferProxy` no longer uses an unnecessary concurrent queue for its pool ([#200](https://github.com/lmdbjava/lmdbjava/issues/200))
+* Closed `Env` is now tracked to prevent unexpected SIGSEGV from later usage  ([#185](https://github.com/lmdbjava/lmdbjava/issues/185))
 * Updated dependencies: JNR-FFI, Agrona and Netty
 
 ### 0.8.2 (24 Sep 2021)
