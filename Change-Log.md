@@ -1,4 +1,7 @@
-### 0.8.3 (Currently unreleased)
+### 0.9.0 (Currently unreleased)
+
+
+### 0.8.3 (04 Feb 2023)
 * Update to LMDB native library 0.9.29 ([#194](https://github.com/lmdbjava/lmdbjava/issues/194))
 * Fix bug where `Cursor` won't release `KeyVal` if write `Txn` already closed ([#197](https://github.com/lmdbjava/lmdbjava/issues/197))
 * Support Netty `ByteBuf` variable sized data ([#183](https://github.com/lmdbjava/lmdbjava/issues/183))
