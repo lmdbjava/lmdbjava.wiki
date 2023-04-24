@@ -1,5 +1,6 @@
 ### 0.9.0 (Currently unreleased)
 * Adopt Zig cross compilation including Apple Silicon support ([#217](https://github.com/lmdbjava/lmdbjava/pull/217))
+* Hold strong reference to all buffers passed to LmdbJava ([#214](https://github.com/lmdbjava/lmdbjava/pull/214))
 * Refactor `Comparator` handling ([#199](https://github.com/lmdbjava/lmdbjava/issues/199))
 * Add `Env.readerCheck()` method and fix associated `Library` method ([#212](https://github.com/lmdbjava/lmdbjava/pull/212))
 * Introduce `Automatic-Module-Name` to `MANIFEST.MF` ([#213](https://github.com/lmdbjava/lmdbjava/pull/213))
