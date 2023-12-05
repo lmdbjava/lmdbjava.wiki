@@ -1,4 +1,7 @@
-### 0.9.0 (Currently unreleased)
+### 0.9.1 (Currently unreleased)
+* No changes at this time
+
+### 0.9.0 (05 Dec 2023)
 * Adopt Zig cross compilation including Apple Silicon support ([#217](https://github.com/lmdbjava/lmdbjava/pull/217))
 * Hold strong reference to all buffers passed to LmdbJava ([#214](https://github.com/lmdbjava/lmdbjava/pull/214))
 * Refactor `Comparator` handling ([#199](https://github.com/lmdbjava/lmdbjava/issues/199))
