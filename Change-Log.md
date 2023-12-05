@@ -4,6 +4,7 @@
 * Refactor `Comparator` handling ([#199](https://github.com/lmdbjava/lmdbjava/issues/199))
 * Add `Env.readerCheck()` method and fix associated `Library` method ([#212](https://github.com/lmdbjava/lmdbjava/pull/212))
 * Introduce `Automatic-Module-Name` to `MANIFEST.MF` ([#213](https://github.com/lmdbjava/lmdbjava/pull/213))
+* Updated dependencies: JNR-FFF, Agrona, Guava and Netty
 
 ### 0.8.3 (04 Feb 2023)
 * Update to LMDB native library 0.9.29 ([#194](https://github.com/lmdbjava/lmdbjava/issues/194))
