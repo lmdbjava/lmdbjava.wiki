@@ -1,6 +1,7 @@
 ### 0.9.1 (Currently unreleased)
 * Update to LMDB 0.9.31 ([#245](https://github.com/lmdbjava/lmdbjava/pull/245))
 * Update to JNR-FFI 2.2.17 ([#235](https://github.com/lmdbjava/lmdbjava/pull/235))
+* Add `DbiFlags.MDB_UNSIGNEDKEY` to fix regression in unsigned buffer comparators ([#237](https://github.com/lmdbjava/lmdbjava/pull/237))
 
 ### 0.9.0 (05 Dec 2023)
 * Adopt Zig cross compilation including Apple Silicon support ([#217](https://github.com/lmdbjava/lmdbjava/pull/217))
