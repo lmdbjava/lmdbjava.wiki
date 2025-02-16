@@ -1,5 +1,6 @@
 ### 0.9.1 (Currently unreleased)
-* No changes at this time
+* Update to LMDB 0.9.31 ([#245](https://github.com/lmdbjava/lmdbjava/pull/245))
+* Update to JNR-FFI 2.2.17 ([#235](https://github.com/lmdbjava/lmdbjava/pull/235))
 
 ### 0.9.0 (05 Dec 2023)
 * Adopt Zig cross compilation including Apple Silicon support ([#217](https://github.com/lmdbjava/lmdbjava/pull/217))
