@@ -1,4 +1,6 @@
-### 0.9.1 (Currently unreleased)
+### 0.9.2 (Currently unreleased)
+
+### 0.9.1 (20 Feb 2025)
 * Add `DbiFlags.MDB_UNSIGNEDKEY` to fix regression in unsigned buffer comparators ([#237](https://github.com/lmdbjava/lmdbjava/pull/237))
 * Update to LMDB 0.9.31 ([#245](https://github.com/lmdbjava/lmdbjava/pull/245))
 * Updated dependencies: [JNR-FFI](https://github.com/lmdbjava/lmdbjava/pull/235), Agrona, Guava and Netty
