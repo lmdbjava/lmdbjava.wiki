@@ -1,6 +1,7 @@
 ### 0.9.2 (Currently unreleased)
 * Resolve `ByteArrayProxy` bug when subject to GC ([#252](https://github.com/lmdbjava/lmdbjava/issues/252))
 * Change GPG key which signs releases ([#260](https://github.com/lmdbjava/lmdbjava/issues/260))
+* Fix major performance regression ([e634b3f](https://github.com/lmdbjava/lmdbjava/commit/e634b3f48fd2dcc6790f580085b8c44dd5d7077b))
 
 ### 0.9.1 (20 Feb 2025)
 * Add `DbiFlags.MDB_UNSIGNEDKEY` to fix regression in unsigned buffer comparators ([#237](https://github.com/lmdbjava/lmdbjava/pull/237))
