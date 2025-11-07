@@ -4,6 +4,7 @@
 * Introduce automated benchmark infrastructure ([#262](https://github.com/lmdbjava/lmdbjava/issues/262))
 * Fix major read performance regression ([e634b3f](https://github.com/lmdbjava/lmdbjava/commit/e634b3f48fd2dcc6790f580085b8c44dd5d7077b))
 * Fix major write performance regression ([#268](https://github.com/lmdbjava/lmdbjava/issues/268))
+* Identified LMDB system library write regression and packaged old versions ([#277](https://github.com/lmdbjava/lmdbjava/issues/277))
 * Replace Zig cross-compiled LMDB with natively compiled versions ([e5b510c](https://github.com/lmdbjava/lmdbjava/commit/e5b510c00a693f3746db6afbba1b51fe1dacc1dc))
 
 ### 0.9.1 (20 Feb 2025)
