@@ -1,4 +1,7 @@
-### 0.9.2 (Currently unreleased)
+### 1.0.0 (Currently unreleased)
+* TBD
+
+### 0.9.2 (08 Nov 2025)
 * Resolve `ByteArrayProxy` bug when subject to GC ([#252](https://github.com/lmdbjava/lmdbjava/issues/252))
 * Change GPG key which signs releases ([#260](https://github.com/lmdbjava/lmdbjava/issues/260))
 * Introduce automated benchmark infrastructure ([#262](https://github.com/lmdbjava/lmdbjava/issues/262))
