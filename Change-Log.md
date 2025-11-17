@@ -1,5 +1,20 @@
 ### 1.0.0 (Currently unreleased)
-* TBD
+* Remove DbiFlags.MDB_UNSIGNEDKEY and change default comparators to be unsigned ([#249](https://github.com/lmdbjava/lmdbjava/issues/249)).
+  * Add a builder for Dbi (`Env.createDbi()`) that makes the choice of comparator more clear.
+  * Deprecate all `Env.openDbi()` methods. The builder is now the only way to create a Dbi.
+  * Add `MDB_INTEGERKEY` specific comparators to `ByteBufferProxy`, `ByteBufProxy` and `DirectBufferProxy`.
+  * Deprecate all methods that take a `XxxFlags...` varargs param.
+  * Add XxxFlagSet interfaces and factory methods so users can pre-compute a FlagSet (and thus its mask value).
+  * Change `BufferProxy.getComparator()` to take the DbiFlagSet as an argument so the proxy can return a comparator appropriate with the Dbi flags.
+  * Allow the native `mdb_cmp` comparator to optionally be used for `CursorIterable` start/stop key comparisons.
+  * Deprecate all `Env.Builder.open()` methods. `Path` is now preferred to `File`. Other arguments have been added as new builder methods.
+  * Add a single new `Env.Builder.open(final Path path)` method.
+  * Add `Env.Builder` methods for setting/adding flags.
+  * Add `Env.Builder` methods for setting the file permissions.
+  * Add `Env.Builder` method for setting the map size with a ByteUnit.
+  * Remove dependency on `com.jakewharton.byteunits:byteunits`.
+* Fix incorrect iteration with `BACKWARD_AT_LEAST` and `BACKWARD_CLOSED` when using DUPSORT ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
+
 
 ### 0.9.2 (08 Nov 2025)
 * Resolve `ByteArrayProxy` bug when subject to GC ([#252](https://github.com/lmdbjava/lmdbjava/issues/252))
