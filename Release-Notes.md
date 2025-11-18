@@ -7,11 +7,11 @@ This section provides details about LMDBJava releases, such as code migrations f
 All uses of flag enum varags parameters have been deprecated, i.e. `,DbiFlags... flags)`.
 
 You are now required to use one of these collection interfaces instead:
-* EnvFlagSet
-* DbiFlagSet
-* PutFlagSet
-* TxnFlagSet
-* CopyFlagSet
+* `EnvFlagSet`
+* `DbiFlagSet`
+* `PutFlagSet`
+* `TxnFlagSet`
+* `CopyFlagSet`
 
 These flag collections pre-compute the combined mask value that is passed down to LMDB.
 This saves repeated work on high use methods like `put(...)`.
