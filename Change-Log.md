@@ -1,3 +1,7 @@
+This is the log of changes made in each release of LMDBJava.
+
+See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes) for more details of new features or breaking changes.
+
 ### 1.0.0 (Currently unreleased)
 * Remove DbiFlags.MDB_UNSIGNEDKEY and change default comparators to be unsigned ([#249](https://github.com/lmdbjava/lmdbjava/issues/249)).
   * Add a builder for Dbi (`Env.createDbi()`) that makes the choice of comparator more clear.
