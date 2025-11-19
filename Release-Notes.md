@@ -1,8 +1,18 @@
 This section provides details about LMDBJava releases, such as code migrations for breaking changes, that are not covered in the [Change Log](../Change-Log).
 
-### v1.0.0 (Unreleased)
+# v1.0.0 (Unreleased)
 
-#### Flags
+## Removal of `DbiFlags.MDB_UNSIGNEDKEY`
+
+`DbiFlags.MDB_UNSIGNEDKEY` was added in v0.9.1 to address a change to comparator behaviour that was made in v0.8.3.
+The change in 0.8.3 made the default comparator signed, which is inconsistent with LMDB's iteration order.
+`DbiFlags.MDB_UNSIGNEDKEY` was added to allow the user to use unsigned comparators. 
+v1.0.0 has removed this flag as the default comparators are now all unsigned and consistent with LMDB's `mdb_cmp` comparator.
+
+Simply remove this flag from your code. No other change is required.
+
+
+## Flags
 
 All uses of flag enum varags parameters have been deprecated, i.e. `,DbiFlags... flags)`.
 
@@ -21,7 +31,8 @@ Each flag enum implements the corresponding XxxFlagSet interface, e.g. `PutFlags
 
 The simplest way to build a flag set is like `PutFlagSet.of(PutFlags.MDB_APPEND, PutFlags.MDB_RESERVE)`, but there are various factor methods and a builder for creating flag sets.
 
-#### `Env' Creation
+
+## `Env' Creation
 
 The static factory method `org.lmdbjava.Env#open` has been deprecated.
 Now, the only way to create/open an `Env` is to use the `Env.Builder` via the existing create methods:
@@ -47,7 +58,8 @@ The following new methods have been added to `Env.Builder`:
 * `org.lmdbjava.Env.Builder#addEnvFlags(org.lmdbjava.EnvFlagSet)`
 * `org.lmdbjava.Env.Builder#addEnvFlags(java.util.Collection<org.lmdbjava.EnvFlags>)`
 
-#### `Dbi` Creation
+
+## `Dbi` Creation
 
 All `Env.openDbi(...)` methods have been deprecated.
 The only way to create/open a `Dbi` is via the new DbiBuilder, which is accessed via:
