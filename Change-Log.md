@@ -19,6 +19,8 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
 * Fix incorrect iteration with `BACKWARD_AT_LEAST` and `BACKWARD_CLOSED` when using DUPSORT ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
 
+### 0.9.3 (Currently unreleased)
+* Repackage LMDB 0.9.33 with broader Linux compatibility (`glibc` and add `musl`) ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
 
 ### 0.9.2 (08 Nov 2025)
 * Resolve `ByteArrayProxy` bug when subject to GC ([#252](https://github.com/lmdbjava/lmdbjava/issues/252))
