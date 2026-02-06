@@ -18,8 +18,6 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
   * Add `Env.Builder` method for setting the map size with a ByteUnit.
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
 * Fix incorrect iteration with `BACKWARD_AT_LEAST` and `BACKWARD_CLOSED` when using DUPSORT ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
-* Repackage LMDB 0.9.33 with broader Linux compatibility (`glibc` and add `musl`) ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
-* Improve error message for undetected operating systems ([#283](https://github.com/lmdbjava/lmdbjava/issues/283))
 
 ### 0.9.3 (06 Feb 2026)
 * Repackage LMDB 0.9.33 with broader Linux compatibility (`glibc` and add `musl`) ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
