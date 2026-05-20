@@ -8,4 +8,5 @@ The purpose of this wiki is to assist the community - and in particular new user
 * [[Value Serialisation and Compression]]
 * [[Concurrency]]
 * [[Storage Efficiency]]
+* [[Deployment]]
 * [[Change Log]]
