@@ -41,6 +41,11 @@ It’s worth emphasising that the above approach is intended to quickly and easi
 
 For a specific recommendation, [LZ4](https://lz4.github.io/lz4/) is generally a good option and its decompression performance exceeds even the newest NVMe drives.
 
+Another option may be to consider using [dictionary based compression](https://facebook.github.io/zstd/#small-data), as supported by ZStandard ([zstd-jni](https://github.com/luben/zstd-jni)).
+If the values being compressed have a reasonable degree of similarity, then creating a dictionary from a sample set of values means that values can be (de)compressed more quickly and with a higher ratio than without a dictionary.
+This approach works particularly well for small values, which is the likely use case for LmdbJava.
+
+
 ## Conclusion
 
 While LMDB allows you to encode values in any way that you wish, using a mainstream serialisation format and compression algorithm for values is highly recommended. Careful selection of each will ensure your application code is more readable and more maintainable, plus requires less overall storage while operating faster. SBE and LZ4 are recommended for consideration.
