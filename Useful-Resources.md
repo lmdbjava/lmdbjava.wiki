@@ -19,6 +19,8 @@ The following links provide useful background information about LMDB itself.
 
 [LMDB architecture and design presentation](https://www.infoq.com/presentations/lmdb-lighting-memory-mapped-database/)
 
+[Another similar LMDB presentation](https://youtu.be/tEa5sAh-kVk?t=168)
+
 [LMDB home page](http://www.lmdb.tech/doc/index.html)
 
 [LMDB command line tools](http://www.lmdb.tech/doc/tools.html)
