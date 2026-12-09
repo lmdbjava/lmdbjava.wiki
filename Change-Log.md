@@ -21,6 +21,7 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
 
 ### 0.9.4 (Currently unreleased)
 * Add Windows `aarch64` support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
+* Select the `musl` native library on `musl`-based Linux ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
 * Update to LMDB 0.9.38, which rejects 0-length values in `MDB_DUPSORT` databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
 * Fix incorrect iteration with `BACKWARD_AT_LEAST`, `BACKWARD_CLOSED` and `BACKWARD_CLOSED_OPEN` when using `MDB_DUPSORT` ([#267](https://github.com/lmdbjava/lmdbjava/issues/267))
   * Add `KeyRangeType.isStartKeyInclusive()` and `KeyRangeType.isStopKeyInclusive()`.
