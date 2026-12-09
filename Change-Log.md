@@ -2,7 +2,7 @@ This is the log of changes made in each release of LMDBJava.
 
 See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes) for more details of new features or breaking changes.
 
-### 1.0.0 (Currently unreleased)
+### 0.10.0 (Currently unreleased)
 * Remove DbiFlags.MDB_UNSIGNEDKEY and change default comparators to be unsigned ([#249](https://github.com/lmdbjava/lmdbjava/issues/249)).
   * Add a builder for Dbi (`Env.createDbi()`) that makes the choice of comparator more clear.
   * Deprecate all `Env.openDbi()` methods. The builder is now the only way to create a Dbi.
@@ -23,6 +23,7 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
 * Add Windows aarch64 support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
 * Update to LMDB 0.9.38, which rejects 0-length values in DUPSORT databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
 * Support heap `ByteBuf` instances in `ByteBufProxy` ([#291](https://github.com/lmdbjava/lmdbjava/pull/291))
+* Document `ByteBufProxy` `nioBuffer()` limitation ([#215](https://github.com/lmdbjava/lmdbjava/issues/215))
 * Update to JNR-FFI 2.3.7 ([#287](https://github.com/lmdbjava/lmdbjava/pull/287))
 * Updated dependencies: JNR Constants, Guava and Netty
 
