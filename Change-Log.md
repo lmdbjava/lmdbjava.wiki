@@ -19,6 +19,13 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
 * Fix incorrect iteration with `BACKWARD_AT_LEAST` and `BACKWARD_CLOSED` when using DUPSORT ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
 
+### 0.9.4 (Currently unreleased)
+* Add Windows aarch64 support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
+* Update to LMDB 0.9.38, which rejects 0-length values in DUPSORT databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
+* Support heap `ByteBuf` instances in `ByteBufProxy` ([#291](https://github.com/lmdbjava/lmdbjava/pull/291))
+* Update to JNR-FFI 2.3.7 ([#287](https://github.com/lmdbjava/lmdbjava/pull/287))
+* Updated dependencies: JNR Constants, Guava and Netty
+
 ### 0.9.3 (06 Feb 2026)
 * Repackage LMDB 0.9.33 with broader Linux compatibility (`glibc` and add `musl`) ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
 * Improve error message for undetected operating systems ([#283](https://github.com/lmdbjava/lmdbjava/issues/283))
