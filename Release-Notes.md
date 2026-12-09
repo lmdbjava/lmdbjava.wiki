@@ -1,13 +1,13 @@
 This section provides details about LMDBJava releases, such as code migrations for breaking changes, that are not covered in the [Change Log](../Change-Log).
 
-# v1.0.0 (Unreleased)
+# v0.10.0 (Unreleased)
 
 ## Removal of `DbiFlags.MDB_UNSIGNEDKEY`
 
 `DbiFlags.MDB_UNSIGNEDKEY` was added in v0.9.1 to address a change to comparator behaviour that was made in v0.8.3.
 The change in 0.8.3 made the default comparator signed, which is inconsistent with LMDB's iteration order.
 `DbiFlags.MDB_UNSIGNEDKEY` was added to allow the user to use unsigned comparators. 
-v1.0.0 has removed this flag as the default comparators are now all unsigned and consistent with LMDB's `mdb_cmp` comparator.
+v0.10.0 has removed this flag as the default comparators are now all unsigned and consistent with LMDB's `mdb_cmp` comparator.
 
 Simply remove this flag from your code. No other change is required.
 
