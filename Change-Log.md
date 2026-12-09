@@ -3,25 +3,25 @@ This is the log of changes made in each release of LMDBJava.
 See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes) for more details of new features or breaking changes.
 
 ### 0.10.0 (Currently unreleased)
-* Remove DbiFlags.MDB_UNSIGNEDKEY and change default comparators to be unsigned ([#249](https://github.com/lmdbjava/lmdbjava/issues/249)).
-  * Add a builder for Dbi (`Env.createDbi()`) that makes the choice of comparator more clear.
-  * Deprecate all `Env.openDbi()` methods. The builder is now the only way to create a Dbi.
+* Remove `DbiFlags.MDB_UNSIGNEDKEY` and change default comparators to be unsigned ([#249](https://github.com/lmdbjava/lmdbjava/issues/249)).
+  * Add a builder for `Dbi` (`Env.createDbi()`) that makes the choice of comparator more clear.
+  * Deprecate all `Env.openDbi()` methods. The builder is now the only way to create a `Dbi`.
   * Add `MDB_INTEGERKEY` specific comparators to `ByteBufferProxy`, `ByteBufProxy` and `DirectBufferProxy`.
   * Deprecate all methods that take a `XxxFlags...` varargs param.
-  * Add XxxFlagSet interfaces and factory methods so users can pre-compute a FlagSet (and thus its mask value).
-  * Change `BufferProxy.getComparator()` to take the DbiFlagSet as an argument so the proxy can return a comparator appropriate with the Dbi flags.
+  * Add `XxxFlagSet` interfaces and factory methods so users can pre-compute a `FlagSet` (and thus its mask value).
+  * Change `BufferProxy.getComparator()` to take the `DbiFlagSet` as an argument so the proxy can return a comparator appropriate with the `Dbi` flags.
   * Allow the native `mdb_cmp` comparator to optionally be used for `CursorIterable` start/stop key comparisons.
   * Deprecate all `Env.Builder.open()` methods. `Path` is now preferred to `File`. Other arguments have been added as new builder methods.
   * Add a single new `Env.Builder.open(final Path path)` method.
   * Add `Env.Builder` methods for setting/adding flags.
   * Add `Env.Builder` methods for setting the file permissions.
-  * Add `Env.Builder` method for setting the map size with a ByteUnit.
+  * Add `Env.Builder` method for setting the map size with a `ByteUnit`.
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
-* Fix incorrect iteration with `BACKWARD_AT_LEAST` and `BACKWARD_CLOSED` when using DUPSORT ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
+* Fix incorrect iteration with `BACKWARD_AT_LEAST` and `BACKWARD_CLOSED` when using `MDB_DUPSORT` ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
 
 ### 0.9.4 (Currently unreleased)
-* Add Windows aarch64 support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
-* Update to LMDB 0.9.38, which rejects 0-length values in DUPSORT databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
+* Add Windows `aarch64` support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
+* Update to LMDB 0.9.38, which rejects 0-length values in `MDB_DUPSORT` databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
 * Support heap `ByteBuf` instances in `ByteBufProxy` ([#291](https://github.com/lmdbjava/lmdbjava/pull/291))
 * Document `ByteBufProxy` `nioBuffer()` limitation ([#215](https://github.com/lmdbjava/lmdbjava/issues/215))
 * Update to JNR-FFI 2.3.7 ([#287](https://github.com/lmdbjava/lmdbjava/pull/287))
