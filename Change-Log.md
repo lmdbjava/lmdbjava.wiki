@@ -18,6 +18,8 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
   * Add `Env.Builder` method for setting the map size with a `ByteUnit`.
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
 * Fix incorrect iteration with `BACKWARD_AT_LEAST`, `BACKWARD_CLOSED` and `BACKWARD_CLOSED_OPEN` when using `MDB_DUPSORT` ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
+* Make `Env.close()` safe to call from several threads at once ([#279](https://github.com/lmdbjava/lmdbjava/issues/279))
+* Improve performance by reusing native memory in transactions and cursors ([020bc96](https://github.com/lmdbjava/lmdbjava/commit/020bc969753a7f103612b0b66fed9efc583dae84))
 
 ### 0.9.4 (Currently unreleased)
 * Add Windows `aarch64` support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
