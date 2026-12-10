@@ -108,4 +108,4 @@ If you called `openDbi` with `nativeCb` set to `true` but no comparator, LMDB st
 
 The public static comparison helpers have been renamed. `ByteArrayProxy.compareArrays`, `ByteBufferProxy.AbstractByteBufferProxy.compareBuff` and `DirectBufferProxy.compareBuff` are now `compareLexicographically`, and each proxy also has a `compareAsIntegerKeys` for `MDB_INTEGERKEY` databases. `ByteArrayProxy.compareArraysSigned` has been removed.
 
-Custom `BufferProxy` implementations must implement `getComparator(DbiFlagSet)`, which replaces `getSignedComparator()` and `getUnsignedComparator()`. `MaskedFlag.isPropagatedToLmdb()` has also been removed.
+Custom `BufferProxy` implementations must implement `getComparator(DbiFlagSet)`, which replaces `getSignedComparator()` and `getUnsignedComparator()`. They must also implement `containsPrefix` and `prefixSuccessor`, which support the new prefix key ranges. `MaskedFlag.isPropagatedToLmdb()` has also been removed.

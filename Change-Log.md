@@ -14,6 +14,8 @@ This is the log of changes made in each release of LMDBJava.
 * Add `Dbi.forEach()` and `Env` read and write transaction helpers ([#303](https://github.com/lmdbjava/lmdbjava/pull/303))
 * Add `Dbi.stream()` ([#304](https://github.com/lmdbjava/lmdbjava/pull/304))
 * Add a `KeyRange` builder ([#305](https://github.com/lmdbjava/lmdbjava/pull/305))
+* Add prefix key ranges with `KeyRange.prefix()` ([#307](https://github.com/lmdbjava/lmdbjava/pull/307))
+* Fix deprecated `Env.openDbi(name, flags)` not using the default Java comparator for ranges ([#308](https://github.com/lmdbjava/lmdbjava/pull/308))
 * Fix `KeyRange` scans with `ByteBuffer` keys whose position is not zero ([eb40549](https://github.com/lmdbjava/lmdbjava/commit/eb40549222c0dd2d5ac0f2a452fe5e63681afb7a))
 * Fix callback comparators lost when their `Dbi` is garbage collected ([33b4129](https://github.com/lmdbjava/lmdbjava/commit/33b4129f0b34debf2b8fb7a51896d9dfcb035638))
 * Reject database names containing a NUL byte, which opened a different database ([1854e5e](https://github.com/lmdbjava/lmdbjava/commit/1854e5e77ccf1f99a86e8bc554ab7dbc096195f0))
