@@ -17,7 +17,6 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
   * Add `Env.Builder` methods for setting the file permissions.
   * Add `Env.Builder` method for setting the map size with a `ByteUnit`.
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
-* Fix incorrect iteration with `BACKWARD_AT_LEAST`, `BACKWARD_CLOSED` and `BACKWARD_CLOSED_OPEN` when using `MDB_DUPSORT` ([#267](https://github.com/lmdbjava/lmdbjava/issues/267)).
 * Make `Env.close()` safe to call from several threads at once ([#279](https://github.com/lmdbjava/lmdbjava/issues/279))
 * Improve performance by reusing native memory in transactions and cursors ([020bc96](https://github.com/lmdbjava/lmdbjava/commit/020bc969753a7f103612b0b66fed9efc583dae84))
 
@@ -26,7 +25,7 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
 * Select the `musl` native library on `musl`-based Linux ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
 * Update to LMDB 0.9.38, which rejects 0-length values in `MDB_DUPSORT` databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
 * Fix incorrect iteration with `BACKWARD_AT_LEAST`, `BACKWARD_CLOSED` and `BACKWARD_CLOSED_OPEN` when using `MDB_DUPSORT` ([#267](https://github.com/lmdbjava/lmdbjava/issues/267))
-  * Add `KeyRangeType.isStartKeyInclusive()` and `KeyRangeType.isStopKeyInclusive()`.
+* Add `KeyRangeType.isStartKeyInclusive()` and `KeyRangeType.isStopKeyInclusive()` ([23f7ae3](https://github.com/lmdbjava/lmdbjava/commit/23f7ae33c7f35109bc40cd20276b7c0dab54f5d9))
 * Support heap `ByteBuf` instances in `ByteBufProxy` ([#291](https://github.com/lmdbjava/lmdbjava/pull/291))
 * Document `ByteBufProxy` `nioBuffer()` limitation ([#215](https://github.com/lmdbjava/lmdbjava/issues/215))
 * Update to JNR-FFI 2.3.7 ([#287](https://github.com/lmdbjava/lmdbjava/pull/287))
