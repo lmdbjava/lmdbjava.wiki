@@ -1,22 +1,12 @@
 This is the log of changes made in each release of LMDBJava.
 
-See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes) for more details of new features or breaking changes.
-
 ### 0.10.0 (Currently unreleased)
-* Remove `DbiFlags.MDB_UNSIGNEDKEY` and change default comparators to be unsigned ([#249](https://github.com/lmdbjava/lmdbjava/issues/249)).
-  * Add a builder for `Dbi` (`Env.createDbi()`) that makes the choice of comparator more clear.
-  * Deprecate all `Env.openDbi()` methods. The builder is now the only way to create a `Dbi`.
-  * Add `MDB_INTEGERKEY` specific comparators to `ByteBufferProxy`, `ByteBufProxy` and `DirectBufferProxy`.
-  * Deprecate all methods that take a `XxxFlags...` varargs param.
-  * Add `XxxFlagSet` interfaces and factory methods so users can pre-compute a `FlagSet` (and thus its mask value).
-  * Change `BufferProxy.getComparator()` to take the `DbiFlagSet` as an argument so the proxy can return a comparator appropriate with the `Dbi` flags.
-  * Allow the native `mdb_cmp` comparator to optionally be used for `CursorIterable` start/stop key comparisons.
-  * Deprecate all `Env.Builder.open()` methods. `Path` is now preferred to `File`. Other arguments have been added as new builder methods.
-  * Add a single new `Env.Builder.open(final Path path)` method.
-  * Add `Env.Builder` methods for setting/adding flags.
-  * Add `Env.Builder` methods for setting the file permissions.
-  * Add `Env.Builder` method for setting the map size with a `ByteUnit`.
-  * Remove dependency on `com.jakewharton.byteunits:byteunits`.
+* Read the [Release Notes 0.10.0](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes-0.10.0) before upgrading, as this release deprecates several methods and changes some behaviour
+* Remove `DbiFlags.MDB_UNSIGNEDKEY` and compare keys unsigned by default, consistent with LMDB ([#249](https://github.com/lmdbjava/lmdbjava/issues/249))
+* Add a `Dbi` builder (`Env.createDbi()`) with an explicit comparator choice, and deprecate `Env.openDbi()` ([#276](https://github.com/lmdbjava/lmdbjava/pull/276))
+* Add `Env.Builder` methods for flags, file permissions and the map size, and deprecate the `File` based `open()` methods ([#276](https://github.com/lmdbjava/lmdbjava/pull/276))
+* Add flag sets such as `PutFlagSet`, and deprecate methods taking flag varargs ([#276](https://github.com/lmdbjava/lmdbjava/pull/276))
+* Add `MDB_INTEGERKEY` comparators to `ByteBufferProxy`, `ByteBufProxy` and `DirectBufferProxy` ([#276](https://github.com/lmdbjava/lmdbjava/pull/276))
 * Prevent JVM crashes by refusing to close an `Env` with open transactions ([#279](https://github.com/lmdbjava/lmdbjava/issues/279))
 * Make `Env.close()` safe to call from several threads at once ([b63ba4d](https://github.com/lmdbjava/lmdbjava/commit/b63ba4d5b4dbe5931e58d541516b43be416e460f))
 * Improve performance by reusing native memory in transactions and cursors ([020bc96](https://github.com/lmdbjava/lmdbjava/commit/020bc969753a7f103612b0b66fed9efc583dae84))
