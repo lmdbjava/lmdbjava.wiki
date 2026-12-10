@@ -17,6 +17,7 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
   * Add `Env.Builder` methods for setting the file permissions.
   * Add `Env.Builder` method for setting the map size with a `ByteUnit`.
   * Remove dependency on `com.jakewharton.byteunits:byteunits`.
+* Prevent JVM crashes by refusing to close an `Env` with open transactions ([#279](https://github.com/lmdbjava/lmdbjava/issues/279))
 * Make `Env.close()` safe to call from several threads at once ([b63ba4d](https://github.com/lmdbjava/lmdbjava/commit/b63ba4d5b4dbe5931e58d541516b43be416e460f))
 * Improve performance by reusing native memory in transactions and cursors ([020bc96](https://github.com/lmdbjava/lmdbjava/commit/020bc969753a7f103612b0b66fed9efc583dae84))
 
