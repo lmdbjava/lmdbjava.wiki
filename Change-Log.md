@@ -21,7 +21,7 @@ See the [Release Notes](https://github.com/lmdbjava/lmdbjava/wiki/Release-Notes)
 * Make `Env.close()` safe to call from several threads at once ([b63ba4d](https://github.com/lmdbjava/lmdbjava/commit/b63ba4d5b4dbe5931e58d541516b43be416e460f))
 * Improve performance by reusing native memory in transactions and cursors ([020bc96](https://github.com/lmdbjava/lmdbjava/commit/020bc969753a7f103612b0b66fed9efc583dae84))
 
-### 0.9.4 (Currently unreleased)
+### 0.9.4 (10 Dec 2026)
 * Add Windows `aarch64` support ([#300](https://github.com/lmdbjava/lmdbjava/issues/300))
 * Select the `musl` native library on `musl`-based Linux ([#280](https://github.com/lmdbjava/lmdbjava/issues/280))
 * Update to LMDB 0.9.38, which rejects 0-length values in `MDB_DUPSORT` databases ([ITS#10522](https://bugs.openldap.org/show_bug.cgi?id=10522))
