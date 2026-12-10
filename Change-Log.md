@@ -10,6 +10,7 @@ This is the log of changes made in each release of LMDBJava.
 * Prevent JVM crashes by refusing to close an `Env` with open transactions ([#279](https://github.com/lmdbjava/lmdbjava/issues/279))
 * Make `Env.close()` safe to call from several threads at once ([b63ba4d](https://github.com/lmdbjava/lmdbjava/commit/b63ba4d5b4dbe5931e58d541516b43be416e460f))
 * Improve performance by reusing native memory in transactions and cursors ([020bc96](https://github.com/lmdbjava/lmdbjava/commit/020bc969753a7f103612b0b66fed9efc583dae84))
+* Improve `CursorIterable` performance by about 25% ([#270](https://github.com/lmdbjava/lmdbjava/pull/270))
 * Fix `KeyRange` scans with `ByteBuffer` keys whose position is not zero ([eb40549](https://github.com/lmdbjava/lmdbjava/commit/eb40549222c0dd2d5ac0f2a452fe5e63681afb7a))
 * Fix callback comparators lost when their `Dbi` is garbage collected ([33b4129](https://github.com/lmdbjava/lmdbjava/commit/33b4129f0b34debf2b8fb7a51896d9dfcb035638))
 * Reject database names containing a NUL byte, which opened a different database ([1854e5e](https://github.com/lmdbjava/lmdbjava/commit/1854e5e77ccf1f99a86e8bc554ab7dbc096195f0))
