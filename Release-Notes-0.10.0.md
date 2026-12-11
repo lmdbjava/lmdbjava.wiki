@@ -109,3 +109,45 @@ If you called `openDbi` with `nativeCb` set to `true` but no comparator, LMDB st
 The public static comparison helpers have been renamed. `ByteArrayProxy.compareArrays`, `ByteBufferProxy.AbstractByteBufferProxy.compareBuff` and `DirectBufferProxy.compareBuff` are now `compareLexicographically`, and each proxy also has a `compareAsIntegerKeys` for `MDB_INTEGERKEY` databases. `ByteArrayProxy.compareArraysSigned` has been removed.
 
 Custom `BufferProxy` implementations must implement `getComparator(DbiFlagSet)`, which replaces `getSignedComparator()` and `getUnsignedComparator()`. They must also implement `containsPrefix` and `prefixSuccessor`, which support the new prefix key ranges. `MaskedFlag.isPropagatedToLmdb()` has also been removed.
+
+## New capabilities
+
+0.10.0 also adds the following. They are optional, and existing code needs no changes to keep working.
+
+### Transaction helpers
+
+`Env` can now open and close a transaction for you. `read` and `readValue` run in a read-only transaction. `write` and `writeValue` run in a read-write transaction, committing it on return or aborting it if the code throws.
+
+```java
+env.write(txn -> db.put(txn, key, val));
+long count = env.readValue(txn -> db.stat(txn).entries);
+```
+
+Buffers obtained in the transaction are valid only until it closes, so copy any data needed afterwards.
+
+### Iterating without a cursor
+
+`Dbi.forEach` visits every entry, or those in a `KeyRange`, and manages the cursor itself. `Dbi.stream` returns a `Stream` of the same entries, which must be closed.
+
+```java
+db.forEach(txn, (k, v) -> process(k, v));
+
+try (Stream<CursorIterable.KeyVal<ByteBuffer>> entries = db.stream(txn, range)) {
+  entries.forEach(kv -> process(kv.key(), kv.val()));
+}
+```
+
+Each entry's key and value are reused as iteration advances, so copy any that are needed later. Do not make the stream parallel.
+
+### Building key ranges
+
+`KeyRange.builder()` builds a range from start and stop keys, each inclusive or exclusive, as an alternative to choosing a `KeyRange` factory method:
+
+```java
+KeyRange<ByteBuffer> range =
+    KeyRange.builder().startInclusive(from).stopExclusive(to).build();
+```
+
+### Prefix ranges
+
+`KeyRange.prefix` and `KeyRange.prefixBackward` visit every key beginning with a prefix. They rely on LMDB's default key order, so they are rejected for databases using `MDB_REVERSEKEY`, `MDB_INTEGERKEY` or a callback comparator.
